@@ -51,12 +51,6 @@ The process for each model is the same to ensure a fair comparison:
 
 ## 🔮 Future Improvements
 
-**Hyperparameter Tuning**: Experiment with different learning rates, embedding sizes, and LSTM/GRU units.
-
-**Use a Larger Dataset**: Training on a larger and more diverse text corpus would help the model generalize better.
-
-**Try Transformer Models**: Implement a more modern architecture like a Transformer (e.g., GPT-2), which can capture even more complex language patterns.
-
   - **Hyperparameter Tuning:** Experiment with different learning rates, embedding sizes, and LSTM/GRU units.
   - **Use a Larger Dataset:** Training on a larger and more diverse text corpus would help the model generalize better.
   - **Try Transformer Models:** Implement a more modern architecture like a Transformer (e.g., GPT-2), which can capture even more complex language patterns.
